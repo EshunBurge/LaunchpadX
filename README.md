@@ -1,4 +1,6 @@
 # LaunchpadX
+The live site runs on GitHub Pages and Supabase: see [SUPABASE.md](SUPABASE.md). The sections below describe the earlier Next.js server version.
+
 Where Women in Tech Connect, Collaborate, and Grow. A Next.js PWA with a PostgreSQL backend.
 
 ## Run it on your computer
