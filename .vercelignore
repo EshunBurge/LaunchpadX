@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+.dev-mail
+.uploads
+test-results
+node_modules
+.next
